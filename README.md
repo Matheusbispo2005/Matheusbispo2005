@@ -15,8 +15,6 @@ Bem-vindo(a) ao meu perfil no GitHub! Sou estudante de tecnologia apaixonado por
 
 ### Tecnologias & Ferramentas de Interesse
 
-*(Dica: mantenha abaixo as linguagens e bancos que você já estuda na faculdade ou por conta própria)*
-
 #### **Backend**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
