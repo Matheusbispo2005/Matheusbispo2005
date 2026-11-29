@@ -28,8 +28,6 @@ Bem-vindo(a) ao meu perfil no GitHub! Sou estudante de tecnologia apaixonado por
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ---
-
-> ⚠️ *Substitua `SEU-USUARIO-GITHUB` nos links abaixo pelo seu nome de usuário real do GitHub.*
 ---
 
 ### Vamos nos conectar?
